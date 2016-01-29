@@ -1,4 +1,4 @@
-## changelogs
+## Change Logs
 
 ### v1.0.3 - 排版优化＋置顶功能
 
