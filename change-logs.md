@@ -1,5 +1,9 @@
 ## Change Logs
 
+### v1.0.4 - 增加hexo-generator-baidu-sitemap
+
+拉取最新源码后，请运行`npm install`
+
 ### v1.0.3 - 排版优化＋置顶功能
 
 1. 响应式排版优化 － 最大宽度设置成1680px
