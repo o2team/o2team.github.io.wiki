@@ -1,1 +1,1 @@
-Welcome to the o2team.github.io wiki!
+1. 安装使用[A0 How to use]
