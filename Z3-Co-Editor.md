@@ -15,4 +15,4 @@
 
 关注公众号可以及时了解我们的信息、博文推送。
 
-![凹凸实验室](//aotu.io/assets/img/qrcode.jpg)
+![凹凸实验室](https://aotu.io/assets/img/qrcode.jpg)
