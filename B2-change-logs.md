@@ -1,5 +1,14 @@
 ## Change Logs
 
+### v2.5.1 一切为了速度
+
+1. 移除了原来`gulp`构建的方式，将`gulp`的任务拆分至hexo插件中去
+2. 图床升级，支持http2。请用新图床[misc](https://github.com/o2team/misc)
+3. 滚屏加载，利用[hexo-generator-fragments](https://github.com/mamboer/hexo-generator-fragments)实现
+4. 资源自动优化（原`gulp`），利用[hexo-filter-cleanup](https://github.com/mamboer/hexo-filter-cleanup)实现
+5. 搜索功能增强，基于[hexo-generator-lunr](https://github.com/o2team/hexo-generator-lunr)实现
+6. SEO优化：分类页面全部静态化
+
 ### v1.0.4 - 增加hexo-generator-baidu-sitemap
 
 拉取最新源码后，请运行`npm install`
