@@ -1,3 +1,5 @@
+> 注意：Hexo目前不支持node 6.x版本，推荐使用v5版本的node.
+
 ### 安装hexo
 
 `npm i hexo-cli -g`
