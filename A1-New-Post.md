@@ -17,17 +17,8 @@
 ### 文章规范
 
 1. 使用markdown写博文 
-2. 博文图片统一位置：`source/img/post/[你的github帐号名]/`
-    在博客内容中可以使用 `pimg` 自定义标签来引用图片。
-
-    其语法格式为：
-    
-    `{% pimg imageName [alt text] [JSONImageAttibutes] %}`
-    
-    例如： 
-    
-    `{% pimg post-aotu.jpg "空格请用%20来区分" '{"title":"hello","class":"test_img"}' %}`
-    需要注意的是：`pimg` 利用空格来划分字段属性，如果一个属性的值需要空格，请将空格用`%20`代替!!!    
+2. 博文图片图床轻使用[misc.aotu.io](https://github.com/o2team/misc)
+    轻详细阅读`misc`图床的[Readme](https://github.com/o2team/misc/blob/gh-pages/Readme.md)文档.
 
 3. 2张标准配图
 
@@ -40,11 +31,15 @@
     subtitle: "凹凸实验室博客是一个托管于Github的静态博客，基于HEXO搭建..."
     date: 2015-11-20 00:24:35
     cover: "封面图片地址"
+    categories: "分类是固定的，请参考首页的分类，选一个合适的！"
     tags:
     - Hexo
     author:
         nick: LV主唱大人
         github_name: mamboer
+    coeditor:
+        name: 联合编辑团队/个人名称
+        url: 个人/团队/博文原文链接均可
 
     ```
 5. 利用`<!-- more --> `设置文章的摘要
