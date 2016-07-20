@@ -53,4 +53,4 @@
 	这里是文章的剩余部分。在hexo模版里可通过{% raw %}{{ post.more }}{% endraw %} 来引用。
     ```
 
-    实际使用请参考[本文]({{ raw_link('_post/2015-11-20-aotu-blog-v1.md') }})。
+    实际使用请参考[本文](https://github.com/o2team/o2team.github.io/blob/v2/source/_posts/2016-07-05-fe-workflow.md)。
