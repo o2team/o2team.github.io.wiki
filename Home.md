@@ -7,3 +7,4 @@
 1. [文章运营](Z1-Operation)
 1. [Web开发测试题](Z2-Web-Developer-Test)
 1. [联合编辑](Z3-Co-Editor)
+1. [开源规范](Z5-Project-Specification)
