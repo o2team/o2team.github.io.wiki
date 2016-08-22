@@ -20,4 +20,10 @@
     没有落地推广页的，建议在个人github下开发，待推广页准备完毕后迁移至o2team.
 
 其他非部门、小组的项目，请在个人github账号下托管。
+
+## 如何将项目从o2team转移到个人名下？
+
+可以在项目设置里面，利用Transfer功能完成迁移。
+
+![image](https://cloud.githubusercontent.com/assets/85879/17851201/5f01db76-6893-11e6-878d-685a2726878b.png)
    
