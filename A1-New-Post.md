@@ -14,6 +14,23 @@
   
   hexo使用markdown来编辑文章，在source目录下，拷贝任意md文件进行创建新的文章。具体可参考下hexo的官方说明
 
+不管是哪种方法，记得修改文章头部的`front-matter`数据：
+
+```
+title: 凹凸实验室博客V1.0.0发布
+subtitle: "凹凸实验室博客是一个托管于Github的静态博客，基于HEXO搭建，主题的定做参考自future-imperfect的扁平简约，暂且命名为`o2`。"
+cover: //img.aotu.io/mamboer/post-aotu.jpg
+date: 2015-10-08 10:24:35
+categories: 项目总结
+draft: false
+tags:
+  - Hexo
+  - 项目总结
+author:
+    nick: LV主唱大人
+    github_name: mamboer
+```
+
 ### 文章规范
 
 1. 使用markdown写博文 
