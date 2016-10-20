@@ -1,4 +1,5 @@
 > 注意：Hexo目前不支持node 6.x版本，推荐使用v5版本的node.
+> mac或linux的同学，如果账户不具管理权限请加`sudo`
 
 ### 安装hexo
 
