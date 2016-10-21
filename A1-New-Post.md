@@ -29,6 +29,10 @@ tags:
 author:
     nick: LV主唱大人
     github_name: mamboer
+wechat:
+    share_cover: http://misc.aotu.io/pfan123/sopcast/sopcast_200x200.png
+    share_title: 微信分享标题
+    share_desc: 微信分享描述
 ```
 
 ### 文章规范
@@ -42,7 +46,7 @@ author:
    - 公众号推广长图: 900x500，命名：xxx_900x500
    - 公众号推广方图：200x200，命名：xxx_200x200
 
-4. 指明文章的副标题、作者信息、封面图片地址
+4. 指明文章的副标题、作者信息、封面图片地址、微信分享展示信息
 
     ```
     subtitle: "凹凸实验室博客是一个托管于Github的静态博客，基于HEXO搭建..."
@@ -57,8 +61,12 @@ author:
     coeditor:
         name: 联合编辑团队/个人名称
         url: 个人/团队/博文原文链接均可
-
+    wechat:
+        share_cover: http://misc.aotu.io/pfan123/sopcast/sopcast_200x200.png
+        share_title: 微信分享标题
+        share_desc: 微信分享描述
     ```
+
 5. 利用`<!-- more --> `设置文章的摘要
 
     示例：
