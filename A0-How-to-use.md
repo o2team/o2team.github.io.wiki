@@ -17,6 +17,12 @@
 
 `npm install`
 
+国内加速：
+
+```
+PHANTOMJS_CDNURL=https://npm.taobao.org/dist/phantomjs npm i --registry=https://registry.npm.taobao.org --no-proxy
+```
+
 运行 `hexo s --watch`
 
 ### 预览
