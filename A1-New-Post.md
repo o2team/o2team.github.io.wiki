@@ -39,7 +39,8 @@ wechat:
 
 1. 使用markdown写博文 
 2. 博文图片图床轻使用[misc.aotu.io](https://github.com/o2team/misc)
-    轻详细阅读`misc`图床的[Readme](https://github.com/o2team/misc/blob/gh-pages/Readme.md)文档.
+
+    请阅读`misc`图床的[Readme](https://github.com/o2team/misc/blob/gh-pages/Readme.md)文档.
 
 3. 2张标准配图
 
