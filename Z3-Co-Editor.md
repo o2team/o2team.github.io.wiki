@@ -14,11 +14,11 @@
 2. 在v2分支的`source/_posts/` 路径下新建文章，格式参考现有的文章，图床请使用您自己的图床哦
 3. `pull request`，注明『投稿』
 
-#### 2）直接加入凹凸实验室
+#### 2）直接加入凹凸实验室（仅适用于已有凹凸实验室成员的推荐）
 
 1. 新建一个[issue](https://github.com/o2team/o2team.github.io/issues)
 
-  标题为`申请加入凹凸实验室`，标签打上`co-editor`，在issue里面提供你简要的公司、团队或个人信息。
+  标题为`申请加入凹凸实验室`，标签打上`co-editor`，在issue里面提供你简要的公司、团队或个人信息、以及**推荐者**。
 
 2. 在审核完信息后我们会联系你并将你加入到凹凸实验室
 3. 加入凹凸后可以直接在[o2team.github.io](https://github.com/o2team/o2team.github.io)仓库上提交文章
